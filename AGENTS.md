@@ -1,5 +1,31 @@
 # Artisse size explorer - handover for any AI or new chat
 
+## What it is
+Static public web page (GitHub Pages, artisse-size-explorer.ak-apps.de) that turns the Artisse sizing sheet into a continuous width/height chart. Summary head for any AI; details below.
+
+## Rules
+- Public repo: nothing private, no patient data, no secrets in files.
+- Update the build stamp, JSON-LD `dateModified` and sitemap `lastmod` with every content commit.
+- Keep the disclaimer and the "not affiliated with Medtronic" notice on every page.
+
+## Privacy class
+`none` — public page, public data.
+
+## Runs on
+`any`
+
+## Where things live
+- GitHub akemmling/artisse-size-explorer (public); folder ~/Dropbox/Scripte-/artisse-size-explorer.
+- Memory: ~/Dropbox/Claude/project-memory/artisse-size-explorer. Wiki topic: artisse-size-explorer.
+
+## Build and test
+No build; open `index.html`. Deploy = push to main (Pages).
+
+## Current state and open items
+Live; open review items in the "Stand 2026-11-01" bullet below.
+
+---
+
 Static web page (GitHub Pages: https://artisse-size-explorer.ak-apps.de/) that turns the Artisse intrasaccular
 device sizing sheet into a continuous width/height chart (scissor-braid model `H² + α²·W² = L²`, exact at the two published
 points per device). Author: Prof. André Kemmling. DOI 10.5281/zenodo.22037111 (cite the archived version). Public repo:
