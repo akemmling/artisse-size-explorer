@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artisse-size-explorer.ak-apps.de/sitemap.xml
