@@ -10,7 +10,7 @@ Key facts
 Pages
 - [Explorer](https://artisse-size-explorer.ak-apps.de/): the interactive chart and dimension comparison; the 20-size table and FAQ are in the "published numbers" section.
 - [Background and methods](https://artisse-size-explorer.ak-apps.de/background.html): the model, data provenance, per-device parameters, caveats.
-- [Legal notice and privacy](https://artisse-size-explorer.ak-apps.de/legal.html): Impressum, disclosure, privacy policy.
+- [Legal notice, disclaimer and privacy](https://artisse-size-explorer.ak-apps.de/legal.html): Impressum, disclosure, full disclaimer, privacy policy.
 - [Video walkthrough](https://youtu.be/-nHWv_m5mf4): how to use the explorer on a case.
 - [Source code](https://github.com/akemmling/artisse-size-explorer)
 - [Citable archive](https://doi.org/10.5281/zenodo.22037111)
