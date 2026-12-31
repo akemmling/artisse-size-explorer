@@ -9,9 +9,9 @@ sizing sheet can only list a handful of fixed compression/height pairs per devic
 turns that into a continuous one: move a slider to any aneurysm width and read the device's
 compressed height, for all twenty Artisse sizes.
 
-Enter an aneurysm width and dome-to-neck height and the tool marks up to three geometrically
-closest sizes, showing the resulting width compression and the protrusion into the neck. A
-geometric match does not confirm clinical suitability.
+Enter an aneurysm width and dome-to-neck height and the tool marks up to three sizes that
+may be fitting candidates, showing the resulting width compression and the protrusion into the
+neck. A match does not confirm clinical suitability.
 
 ## How it works, in one paragraph
 
