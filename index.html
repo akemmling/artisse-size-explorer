@@ -915,7 +915,7 @@ function runMatch(){
     firstFit = primary;
     if(primary>=0){
       const dv=devices[primary], comp=Math.round((dv.b-W)/dv.b*100), pr=heightAt(dv,W)-H;
-      const base='Geometrically closest: '+dv.b.toFixed(1)+'\u00d7'+dv.c.toFixed(1)+' \u00b7 '+comp+'% width compression \u00b7 +'+fmt(pr)+' mm protrusion into neck';
+      const base='Consider '+dv.b.toFixed(1)+'\u00d7'+dv.c.toFixed(1)+' \u00b7 '+comp+'% width compression \u00b7 +'+fmt(pr)+' mm protrusion into neck';
       matchInfo.innerHTML = pr>1.5 ? base+' \u00b7 <span style="color:var(--warn)">protrusion may be too high!</span>' : base;
     }
     else matchInfo.textContent= reach>0 ? 'No size with positive compression and protrusion' : 'No device reaches this width';
