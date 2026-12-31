@@ -253,7 +253,7 @@ footer a:hover{text-decoration:underline;}
   <header>
     <div class="head-top">
       <p class="eyebrow">Artisse&trade; size explorer</p>
-      <span class="version" title="build">v202612101200</span>
+      <span class="version" title="build">v202612311200</span>
     </div>
     <h1>Background &amp; methods</h1>
     <p class="lede">The braid model, the data provenance, and a width&ndash;height map of every Artisse size
@@ -361,17 +361,17 @@ footer a:hover{text-decoration:underline;}
       negative (amber) means it would come up short.</p>
 
     <p class="step">07 — Matching an aneurysm</p>
-    <h3>How sizes are recommended</h3>
+    <h3>How the geometrically closest sizes are marked</h3>
     <p>Entering a sac width sets every device's deployed width to that value (the braid conforms to the
       cavity), so each row shows the height that device would take in that sac. Each device is then judged on two
       things together &mdash; how far it protrudes into the neck (compressed height minus sac height) and how much
       its width is compressed. A size is a candidate fit when protrusion is in the working range and width
       compression is positive: a <b>good</b> fit protrudes <b>0.5&ndash;1.0&nbsp;mm</b>; an <b>acceptable</b> fit
       protrudes a shallower <b>0.2&ndash;0.5&nbsp;mm</b>, allowed only when width compression reaches
-      <b>&ge;20%</b> to compensate. A flush 0%-compression size is never recommended (no radial apposition).</p>
-    <p>Up to <b>three</b> suitable devices are marked with a single star
-      (<span style="color:var(--teal); font-weight:700">&#9733;</span>); the lead pick &mdash; named in
-      <i>Consider&hellip;</i> &mdash; carries a slightly stronger highlight. For a narrow sac the lead pick is the
+      <b>&ge;20%</b> to compensate. A flush 0%-compression size is never marked (no radial apposition).</p>
+    <p>Up to <b>three</b> geometrically closest devices are marked with a single star
+      (<span style="color:var(--teal); font-weight:700">&#9733;</span>); the lead pick &mdash; named after
+      <i>Geometrically closest:</i> &mdash; carries a slightly stronger highlight. For a narrow sac the lead pick is the
       candidate with the <b>greatest width compression</b>. For a sac <b>wider than 4&nbsp;mm</b> the lead pick
       instead targets the size whose protrusion lands closest to <b>&ge;1&nbsp;mm</b>, since a wider sac seats more
       securely with a little more neck protrusion. Protrusion beyond <b>1.0&nbsp;mm</b> is not a good or acceptable
@@ -419,8 +419,9 @@ footer a:hover{text-decoration:underline;}
       [c]). Everything in between, and the entire sub-[a] zone, are unvalidated estimates from a simplified
       braid model; they are not Medtronic figures and have not been clinically verified. The device silhouette
       and radiopaque markers are schematic. Always confirm sizing against the current Instructions for Use and
-      your own measurements. This tool is not affiliated with, sponsored, or endorsed by Medtronic; Artisse is
-      a trademark of Medtronic. Official reference chart:
+      your own measurements. The author is a paid Medtronic consultant; the tool was developed independently,
+      without funding, commissioning, review or endorsement by Medtronic. Artisse and Medtronic are trademarks of
+      their respective owners and are used for identification only. Official reference chart:
       <a href="https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/products/neurological/neurovascular/artisse-wallchart-en-gb.pdf" target="_blank" rel="noopener">Medtronic Artisse wallchart (EN-GB, PDF)</a>.</p>
   </section>
 
@@ -472,14 +473,22 @@ footer a:hover{text-decoration:underline;}
     <span class="byline">Created by Prof. Dr. André Kemmling, Clinic for Neuroradiology, University Hospital
     Marburg (UKGM), Germany &middot; for research and educational use &middot;
     &copy; 2026 André Kemmling. All rights reserved. &middot;
-    <a href="mailto:kemmling@uni-marburg.de">kemmling@uni-marburg.de</a></span>
+    <a href="mailto:kemmling@uni-marburg.de">kemmling@uni-marburg.de</a> &middot;
+    <a href="legal.html">Legal notice (Impressum) &amp; privacy</a></span>
 
     <div class="disclaimer">
       <span class="dh">Disclaimer</span>
       <p>This tool was produced by Prof. Dr. André Kemmling and is subject to copyright. It is intended
         solely for educational purposes and is provided free of charge. It does not constitute a
         recommendation for, or promotion of, any diagnostic method, treatment or medical device described
-        or mentioned, and it is not affiliated with, sponsored or endorsed by any manufacturer.</p>
+        or mentioned.</p>
+      <p>Disclosure: Andr&eacute; Kemmling is a paid consultant for Medtronic, the manufacturer of Artisse. The size
+        explorer was developed independently, without funding, commissioning, review or endorsement by Medtronic.</p>
+      <p>This tool provides geometric comparisons based on published manufacturer dimensions. It is not a medical
+        device or a clinical decision-support system and is not intended for diagnosis, treatment planning or device
+        selection in individual patients. A geometric match does not confirm clinical suitability. Verify all
+        dimensions against the manufacturer&rsquo;s current instructions for use. Artisse and Medtronic are trademarks
+        of their respective owners and are used for identification only.</p>
       <p>No patient data of any kind is transmitted, processed or stored: any measurements entered remain
         in the browser on the user&rsquo;s own device.</p>
       <p>It is expressly noted that the sizing relationships shown here do not necessarily represent a
@@ -490,8 +499,9 @@ footer a:hover{text-decoration:underline;}
         general, and does not replace individual professional consultation by qualified medical personnel.
         The decision for a specific treatment method should always rest on the individual advice of the
         treating specialist. Any action based on the content shown here is at the user&rsquo;s own risk.</p>
-      <p>No liability is assumed for the accuracy, completeness or timeliness of the presented content. By
-        using this tool, the user accepts this disclaimer.</p>
+      <p>The content is provided free of charge and without warranty of accuracy, completeness or timeliness.
+        Liability for intent and gross negligence, for injury to life, body or health, and under mandatory law
+        remains unaffected.</p>
     </div>
   </footer>
   </div>

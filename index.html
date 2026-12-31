@@ -38,7 +38,7 @@
   ],
   "identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.22037111"},
   "datePublished":"2026-06-26",
-  "dateModified":"2026-12-10",
+  "dateModified":"2026-12-31",
   "description":"Interactive Artisse™ sizing chart: read the compressed height of every Artisse intrasaccular device at any aneurysm width, not just the few compression pairs the printed Medtronic chart lists.",
   "applicationCategory":"MedicalApplication",
   "operatingSystem":"Any (web browser)",
@@ -59,7 +59,7 @@
   "video":{
     "@type":"VideoObject",
     "name":"Artisse sizing for brain aneurysm using the dynamic height explorer",
-    "description":"Walkthrough of the Artisse size explorer on a brain aneurysm case: choosing an Artisse intrasaccular device size from the dynamic compressed-height chart (research and education only).",
+    "description":"Walkthrough of the Artisse size explorer on a brain aneurysm case: comparing Artisse intrasaccular device dimensions with the dynamic compressed-height chart (research and education only).",
     "thumbnailUrl":"https://i.ytimg.com/vi/-nHWv_m5mf4/hqdefault.jpg",
     "uploadDate":"2026-07-01T09:45:37-07:00",
     "url":"https://youtu.be/-nHWv_m5mf4",
@@ -94,7 +94,7 @@
    "name": "What does the Artisse size explorer add to the printed sizing chart?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The printed chart gives one compressed height per device. The explorer gives the compressed height of every device at any aneurysm width and, for a measured width and dome–neck height, flags the sizes whose compressed shape is likely to fit, with the expected protrusion at the neck."
+    "text": "The printed chart gives one compressed height per device. The explorer gives the compressed height of every device at any aneurysm width and, for a measured width and dome–neck height, marks the geometrically closest sizes and the expected protrusion at the neck. A geometric match does not confirm clinical suitability."
    }
   },
   {
@@ -102,7 +102,7 @@
    "name": "Is the Artisse size explorer free and who made it?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. It is a free, independent educational tool by Prof. Dr. André Kemmling, Neuroradiology, University Hospital Marburg (DOI 10.5281/zenodo.22037111). Intermediate values are not clinically validated; device choice remains the treating physician's decision."
+    "text": "Yes. It is a free educational tool by Prof. Dr. André Kemmling, developed independently of Medtronic (he is a paid Medtronic consultant; see the legal notice) (DOI 10.5281/zenodo.22037111). Intermediate values are not clinically validated, and the tool is not intended for device selection in individual patients."
    }
   }
  ]
@@ -415,7 +415,7 @@ footer a:hover{text-decoration:underline;}
   <header>
     <div class="head-top">
       <p class="eyebrow">Interactive sizing chart</p>
-      <span class="version" title="build">v202612101200</span>
+      <span class="version" title="build">v202612311200</span>
     </div>
     <h1>Dynamic size explorer for the Artisse&trade; Intrasaccular Device</h1>
     <div class="caliper"><span class="bar"></span></div>
@@ -423,11 +423,11 @@ footer a:hover{text-decoration:underline;}
 
   <div class="app">
     <section class="card rows-panel" aria-label="Device sliders">
-      <p class="lede">Move the slider to see how height changes with compression for each Artisse. Enter a
-        measured aneurysm and let the tool flag up to three devices (<span style="color:var(--teal); font-weight:700">&#9733;</span>)
-        where compressed shape probably fits (or choose your desired protrusion at the neck).</p>
+      <p class="lede">Move the slider to see how height changes with compression for each Artisse. Enter
+        aneurysm dimensions to mark up to three geometrically closest sizes (<span style="color:var(--teal); font-weight:700">&#9733;</span>)
+        and read the protrusion at the neck. A geometric match does not confirm clinical suitability.</p>
       <div class="matcher">
-        <span class="ml">Match aneurysm</span>
+        <span class="ml">Compare sizes</span>
         <label><span class="lt">width</span><input id="in-w" type="number" step="0.1" min="0" placeholder="mm" aria-label="Aneurysm width in millimetres"></label>
         <label><span class="lt">height (dome&ndash;neck)</span><input id="in-h" type="number" step="0.1" min="0" placeholder="mm" aria-label="Aneurysm dome-to-neck height in millimetres"></label>
         <button id="clear" type="button">Clear</button>
@@ -543,7 +543,7 @@ footer a:hover{text-decoration:underline;}
       <ol class="cc-list" id="community-list"></ol>
       <ol class="cc-list" id="community-list2"></ol>
     </div>
-    <p class="fine" style="margin-top:14px">Anonymous, cookieless counts via GoatCounter (unique visitors per day, no personal data).
+    <p class="fine" style="margin-top:14px">Anonymous, cookieless counts via GoatCounter (unique visitors per day, aggregate counts only; see <a href="legal.html#privacy">privacy policy</a>).
       Refreshed several times a day; last update <span id="community-upd">&ndash;</span>.</p>
   </section>
 
@@ -617,14 +617,16 @@ footer a:hover{text-decoration:underline;}
     <details class="faq">
       <summary>What does the explorer add to the printed Medtronic sizing chart?</summary>
       <p>The printed chart lists one compressed height per device. The explorer reads the compressed height of every
-        device at any aneurysm width, and, given a measured width and dome&ndash;neck height, flags the sizes whose
-        compressed shape is likely to fit and shows the expected protrusion at the neck.</p>
+        device at any aneurysm width, and, given a measured width and dome&ndash;neck height, marks the geometrically
+        closest sizes and shows the expected protrusion at the neck. A geometric match does not confirm clinical
+        suitability.</p>
     </details>
     <details class="faq">
       <summary>Who made it, and is it validated?</summary>
       <p>Prof. Dr. Andr&eacute; Kemmling, Neuroradiology, University Hospital Marburg, as a free educational tool
-        (DOI 10.5281/zenodo.22037111). It is independent of the manufacturer. The intermediate values have not been
-        clinically validated; device choice remains the treating physician&rsquo;s decision under the current IFU.</p>
+        (DOI 10.5281/zenodo.22037111), developed independently of Medtronic; he is a paid Medtronic consultant (see
+        the <a href="legal.html">legal notice</a>). The intermediate values have not been clinically validated, and the
+        tool is not intended for device selection in individual patients.</p>
     </details>
   </section>
 
@@ -649,21 +651,28 @@ footer a:hover{text-decoration:underline;}
     <b>Run it as an app:</b> in Safari choose File &#9656; Add to Dock; or in Chrome use the &#8942; menu
     &#9656; Cast, Save and Share &#9656; Create Shortcut and tick &ldquo;Open as window.&rdquo; The file is
     fully self-contained and works offline.<br><br>
-    <b>Privacy:</b> this page stores no cookies and collects no personal data. Anonymous, cookieless usage
-    counts are recorded via GoatCounter (privacy-friendly analytics &mdash; no consent banner required) so the
-    author can gauge how widely the tool is used. If you email the author, your message and address are used
-    only to reply, and are never shared.<br><br>
+    <b>Privacy:</b> this page sets no cookies, and measurements you enter stay in your browser. Cookieless
+    visit counts are recorded via GoatCounter so the author can gauge how widely the tool is used. Details in the
+    <a href="legal.html#privacy">privacy policy</a>.<br><br>
     <span class="byline">Created by Prof. Dr. André Kemmling, Clinic for Neuroradiology, University Hospital
     Marburg (UKGM), Germany &middot; for research and educational use &middot;
     &copy; 2026 André Kemmling. All rights reserved. &middot;
-    <a href="mailto:kemmling@uni-marburg.de">kemmling@uni-marburg.de</a></span>
+    <a href="mailto:kemmling@uni-marburg.de">kemmling@uni-marburg.de</a> &middot;
+    <a href="legal.html">Legal notice (Impressum) &amp; privacy</a></span>
 
     <div class="disclaimer">
       <span class="dh">Disclaimer</span>
       <p>This tool was produced by Prof. Dr. André Kemmling and is subject to copyright. It is intended
         solely for educational purposes and is provided free of charge. It does not constitute a
         recommendation for, or promotion of, any diagnostic method, treatment or medical device described
-        or mentioned, and it is not affiliated with, sponsored or endorsed by any manufacturer.</p>
+        or mentioned.</p>
+      <p>Disclosure: Andr&eacute; Kemmling is a paid consultant for Medtronic, the manufacturer of Artisse. The size
+        explorer was developed independently, without funding, commissioning, review or endorsement by Medtronic.</p>
+      <p>This tool provides geometric comparisons based on published manufacturer dimensions. It is not a medical
+        device or a clinical decision-support system and is not intended for diagnosis, treatment planning or device
+        selection in individual patients. A geometric match does not confirm clinical suitability. Verify all
+        dimensions against the manufacturer&rsquo;s current instructions for use. Artisse and Medtronic are trademarks
+        of their respective owners and are used for identification only.</p>
       <p>No patient data of any kind is transmitted, processed or stored: any measurements entered remain
         in the browser on the user&rsquo;s own device.</p>
       <p>It is expressly noted that the sizing relationships shown here do not necessarily represent a
@@ -674,8 +683,9 @@ footer a:hover{text-decoration:underline;}
         general, and does not replace individual professional consultation by qualified medical personnel.
         The decision for a specific treatment method should always rest on the individual advice of the
         treating specialist. Any action based on the content shown here is at the user&rsquo;s own risk.</p>
-      <p>No liability is assumed for the accuracy, completeness or timeliness of the presented content. By
-        using this tool, the user accepts this disclaimer.</p>
+      <p>The content is provided free of charge and without warranty of accuracy, completeness or timeliness.
+        Liability for intent and gross negligence, for injury to life, body or health, and under mandatory law
+        remains unaffected.</p>
     </div>
   </footer>
 </div>
@@ -905,7 +915,7 @@ function runMatch(){
     firstFit = primary;
     if(primary>=0){
       const dv=devices[primary], comp=Math.round((dv.b-W)/dv.b*100), pr=heightAt(dv,W)-H;
-      const base='Consider '+dv.b.toFixed(1)+'\u00d7'+dv.c.toFixed(1)+' \u00b7 '+comp+'% width compression \u00b7 +'+fmt(pr)+' mm protrusion into neck';
+      const base='Geometrically closest: '+dv.b.toFixed(1)+'\u00d7'+dv.c.toFixed(1)+' \u00b7 '+comp+'% width compression \u00b7 +'+fmt(pr)+' mm protrusion into neck';
       matchInfo.innerHTML = pr>1.5 ? base+' \u00b7 <span style="color:var(--warn)">protrusion may be too high!</span>' : base;
     }
     else matchInfo.textContent= reach>0 ? 'No size with positive compression and protrusion' : 'No device reaches this width';
@@ -923,7 +933,7 @@ document.getElementById('clear').addEventListener('click',()=>{ inW.value=''; in
 requestAnimationFrame(positionTicks);
 window.addEventListener('resize',positionTicks);
 </script>
-<!-- Anonymous, cookieless usage analytics via GoatCounter (no consent banner needed; your own/localhost visits
+<!-- Cookieless usage analytics via GoatCounter (described in legal.html#privacy; your own/localhost visits
      are not counted). Claim the code "akemmling" at https://www.goatcounter.com to view the dashboard.
      To change the code or switch provider, edit the line below. -->
 <script data-goatcounter="https://akemmling.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

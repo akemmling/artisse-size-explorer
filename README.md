@@ -9,9 +9,9 @@ sizing sheet can only list a handful of fixed compression/height pairs per devic
 turns that into a continuous one: move a slider to any aneurysm width and read the device's
 compressed height, for all twenty Artisse sizes.
 
-Enter a measured aneurysm width and dome-to-neck height and the tool flags up to three devices
-whose compressed shape is likely to fit, showing the resulting width compression and the
-protrusion into the neck.
+Enter an aneurysm width and dome-to-neck height and the tool marks up to three geometrically
+closest sizes, showing the resulting width compression and the protrusion into the neck. A
+geometric match does not confirm clinical suitability.
 
 ## How it works, in one paragraph
 
@@ -31,7 +31,10 @@ verified. This tool is for education and research; it does not replace the curre
 for Use, your own measurements, or professional consultation. The full disclaimer is at the
 bottom of each page.
 
-Not affiliated with, sponsored by, or endorsed by Medtronic. Artisse is a trademark of Medtronic.
+Disclosure: the author is a paid consultant for Medtronic, the manufacturer of Artisse. The size explorer was
+developed independently, without funding, commissioning, review or endorsement by Medtronic. Artisse and
+Medtronic are trademarks of their respective owners and are used for identification only. Legal notice and
+privacy policy: https://artisse-size-explorer.ak-apps.de/legal.html
 
 ## Files
 
